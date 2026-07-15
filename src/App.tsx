@@ -3,7 +3,7 @@ import './App.css'
 
 function TopBread() {
   return (
-    <div className="bg-amber-600 w-64 h-12 rounded-t-full flex items-center justify-center text-white font-bold tracking-wide shadow-md">
+    <div className="bg-amber-500 w-64 h-14 rounded-t-full flex items-center justify-center text-amber-900 font-bold tracking-wide shadow-lg border-b-4 border-amber-700">
       Top Bread
     </div>
   )
@@ -11,15 +11,7 @@ function TopBread() {
 
 function Tomato({ label }: { label: string }) {
   return (
-    <div className="bg-red-500 w-60 h-6 flex items-center justify-center text-white text-sm font-bold">
-      {label}
-    </div>
-  )
-}
-
-function Lettuce({ label }: { label: string }) {
-  return (
-    <div className="bg-green-500 w-64 h-6 flex items-center justify-center text-white text-sm font-bold">
+    <div className="bg-red-500 w-60 h-5 flex items-center justify-center text-white text-xs font-bold shadow-sm">
       {label}
     </div>
   )
@@ -27,21 +19,28 @@ function Lettuce({ label }: { label: string }) {
 
 function Meat({ label }: { label: string }) {
   return (
-    <div className="bg-amber-900 w-60 h-8 flex items-center justify-center text-white text-sm font-bold">
+    <div className="bg-amber-900 w-56 h-10 flex items-center justify-center text-amber-200 text-sm font-bold shadow-md border-y-2 border-amber-950">
       {label}
     </div>
   )
 }
 
-
+function Lettuce({ label }: { label: string }) {
+  return (
+    <div className="bg-green-500 w-64 h-5 flex items-center justify-center text-green-900 text-xs font-bold shadow-sm">
+      {label}
+    </div>
+  )
+}
 
 function BaseBread() {
   return (
-    <div className="bg-amber-600 w-64 h-8 rounded-b-full flex items-center justify-center text-white font-bold tracking-wide shadow-md">
+    <div className="bg-amber-500 w-64 h-8 rounded-b-full flex items-center justify-center text-amber-900 font-bold tracking-wide shadow-lg border-t-4 border-amber-700">
       Base Bread
     </div>
   )
 }
+
 
 function App() {
   const [hasLettuce, setHasLettuce] = useState(true)
